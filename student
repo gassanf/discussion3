@@ -1,0 +1,27 @@
+using System;
+
+public class Student
+{
+    // Automatic properties
+    public string Name { get; set; }
+    public int Age { get; set; }
+
+    // Constructor
+    public Student(string name, int age)
+    {
+        Name = name;
+        Age = age;
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        // Create an instance of the Student class
+        Student student1 = new Student("Alex", 20);
+
+        Console.WriteLine($"Name: {student1.Name}");
+        Console.WriteLine($"Age: {student1.Age}");
+    }
+}
